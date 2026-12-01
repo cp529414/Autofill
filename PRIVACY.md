@@ -1,12 +1,12 @@
 # Privacy Policy for Autofill
 
-Effective and last updated: October 7, 2026
+Effective and last updated: December 2, 2026
 
-Autofill is a free Chrome extension maintained by the GitHub account cp529414. This policy covers extension version 1.0 and this project website.
+Autofill is a free extension for Google Chrome and Microsoft Edge maintained by the GitHub account cp529414. This policy covers extension version 1.0 and this project website.
 
 ## Information processed by the extension
 
-Autofill stores rules, named variables, and preferences locally in your Chrome profile using chrome.storage.local. Rules can include website URL patterns, field selectors, values you provide, delays, click actions, and custom JavaScript. Preferences include language, theme, fill mode, manual execution, site exclusions, recheck settings, and notification settings. Captured interactions and pending captured rules can include field values, selectors, and page addresses. Depending on what you save, these values may contain personal or sensitive information.
+Autofill stores rules, named variables, and preferences locally in your browser profile using chrome.storage.local. Rules can include website URL patterns, field selectors, values you provide, delays, click actions, and custom JavaScript. Preferences include language, theme, fill mode, manual execution, site exclusions, recheck settings, and notification settings. Captured interactions and pending captured rules can include field values, selectors, and page addresses. Depending on what you save, these values may contain personal or sensitive information.
 
 The extension reads page addresses and relevant page elements to match, capture, and run rules, including in frames. This is used for form automation, not for building an advertising profile or a browsing-history database. Clipboard text is read when a rule uses the {{clipboard}} value template. A clipboard value may be processed automatically when its matching rule runs, without another clipboard prompt.
 
@@ -14,7 +14,7 @@ Active named variable values are substituted only for matching active rules. Var
 
 ## Local storage and transmission
 
-The reviewed bundled extension code does not use developer-operated servers, analytics, advertising trackers, or Chrome storage synchronization. The maintainer does not receive your saved rules, clipboard contents, or filled values through the bundled extension. Local storage is not an encrypted password vault.
+The reviewed bundled extension code does not use developer-operated servers, analytics, advertising trackers, or browser storage synchronization. The maintainer does not receive your saved rules, clipboard contents, or filled values through the bundled extension. Local storage is not an encrypted password vault.
 
 When a rule fills a field, the destination website can read the inserted value, including before you submit the form. Click actions may submit a form. Custom JavaScript you create or import can read page data, make network requests, or send information elsewhere. These user-configured actions are governed by the destination services and the code you choose to run. Inspect rules before importing them and use only scripts you trust. Exported JSON backups and clipboard copies contain rules, variables, and preferences; sharing those copies discloses them to their recipients.
 
@@ -25,9 +25,9 @@ When a rule fills a field, the destination website can read the inserted value, 
 - Tabs: identify the active page and match rules to its address.
 - Scripting: carry out configured actions and supported widget interactions on matching pages.
 - Web navigation: coordinate automation as pages and frames navigate.
-- User scripts: optionally run your configured scripts when ordinary script injection is blocked; Chrome's user-script setting must be enabled.
+- User scripts: optionally run your configured scripts when ordinary script injection is blocked; your browser's user-script setting must be enabled.
 - Offscreen: monitor system appearance for the toolbar icon and provide the clipboard reader. Clipboard read: read clipboard text only for clipboard value templates.
-- Access to all websites: find and fill matching controls on the websites you configure. This is broad access; Chrome's site-access controls can restrict it. File-page access additionally requires you to enable Allow access to file URLs.
+- Access to all websites: find and fill matching controls on the websites you configure. This is broad access; your browser's site-access controls can restrict it. File-page access additionally requires you to enable Allow access to file URLs.
 
 ## Use and sharing
 
@@ -35,7 +35,7 @@ Information is used to provide the extension's form automation features. The mai
 
 ## Retention and your controls
 
-Saved rules, variables, and preferences remain in your local Chrome profile until removed or overwritten. You can edit or delete rules and variables in extension settings, export a backup, restrict site access in Chrome, and disable or uninstall the extension. Uninstalling removes the extension's local storage; exported files, clipboard copies, information already sent to websites, and browser or system backups must be managed separately. Remove clipboard templates to stop clipboard-based fills. Avoid storing passwords, payment details, or other highly sensitive values in rules.
+Saved rules, variables, and preferences remain in your local browser profile until removed or overwritten. You can edit or delete rules and variables in extension settings, export a backup, restrict site access in your browser, and disable or uninstall the extension. Uninstalling removes the extension's local storage; exported files, clipboard copies, information already sent to websites, and browser or system backups must be managed separately. Remove clipboard templates to stop clipboard-based fills. Avoid storing passwords, payment details, or other highly sensitive values in rules.
 
 ## Website, practice form, and GitHub
 

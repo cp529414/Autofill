@@ -1,8 +1,8 @@
 # Terms of Use for Autofill
 
-Effective and last updated: October 5, 2026
+Effective and last updated: December 2, 2026
 
-These terms cover the Autofill Chrome extension and its project website, provided by the GitHub account cp529414. By using them, you agree to these terms. If you disagree, discontinue use and uninstall the extension.
+These terms cover the Autofill extension for Google Chrome and Microsoft Edge and its project website, provided by the GitHub account cp529414. By using them, you agree to these terms. If you disagree, discontinue use and uninstall the extension.
 
 ## Free use and availability
 
