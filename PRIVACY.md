@@ -2,7 +2,7 @@
 
 Effective and last updated: December 2, 2026
 
-Autofill is a free extension for Google Chrome and Microsoft Edge maintained by the GitHub account cp529414. This policy covers extension version 1.0 and this project website.
+Autofill is a free extension for Google Chrome and Microsoft Edge maintained by the GitHub account cp529414. This policy covers extension versions 1.0 and 1.0.1 and this project website.
 
 ## Information processed by the extension
 
