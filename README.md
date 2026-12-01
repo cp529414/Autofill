@@ -6,9 +6,9 @@
 
 # Autofill
 
-Current published website for the Autofill Chrome extension.
+Current published website for the Autofill Chrome and Edge extension.
 
-[Website](https://cp529414.github.io/Autofill/) · [Practice](https://cp529414.github.io/Autofill/practice.html) · [User guide](https://cp529414.github.io/Autofill/guide.html) · [Privacy](https://cp529414.github.io/Autofill/privacy.html) · [Terms](https://cp529414.github.io/Autofill/terms.html)
+[Chrome Web Store](https://chromewebstore.google.com/detail/autofill/blfejlinagkbnhlgaageoakekkgfhbng) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/autofill/cpgkjlkppciifcjcaklpbknkochblnpk) · [Website](https://cp529414.github.io/Autofill/) · [Practice](https://cp529414.github.io/Autofill/practice.html) · [User guide](https://cp529414.github.io/Autofill/guide.html) · [Privacy](https://cp529414.github.io/Autofill/privacy.html) · [Terms](https://cp529414.github.io/Autofill/terms.html)
 
 Report issues at https://github.com/cp529414/Autofill/issues. Do not include private values or exported rules containing sensitive data.
 
