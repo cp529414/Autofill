@@ -1,117 +1,74 @@
 [
   {
     "type": "text",
-    "signature": "input[id=\"full-name\"][name=\"full-name\"][type=\"text\"]",
-    "modifier": "value",
+    "signature": "input[id=\"sample-text\"]",
     "value": "Alex Rodri"
   },
   {
     "type": "text",
-    "signature": "input[id=\"email\"][name=\"email\"][type=\"email\"]",
-    "modifier": "value",
-    "value": "alex@example.com"
-  },
-  {
-    "type": "text",
-    "signature": "input[id=\"phone\"][name=\"phone\"][type=\"tel\"]",
-    "modifier": "value",
-    "value": "+1 202 555 0148"
-  },
-  {
-    "type": "text",
-    "signature": "textarea[id=\"address\"][name=\"address\"]",
-    "modifier": "value",
+    "signature": "textarea[id=\"sample-multiline\"]",
     "value": "123 Example Street\nNew York"
   },
   {
     "type": "text",
-    "signature": "input[id=\"search\"][name=\"search\"][type=\"search\"]",
-    "modifier": "value",
+    "signature": "input[id=\"search\"][type=\"search\"]",
     "value": "practice"
   },
   {
     "type": "text",
-    "signature": "input[id=\"website\"][name=\"website\"][type=\"url\"]",
-    "modifier": "value",
-    "value": "https://example.com"
-  },
-  {
-    "type": "text",
-    "signature": "input[id=\"password\"][name=\"password\"][type=\"password\"]",
-    "modifier": "value",
+    "signature": "input[id=\"password\"][type=\"password\"]",
     "value": "Example-only-123"
   },
   {
     "type": "text",
-    "signature": "input[id=\"quantity\"][name=\"quantity\"][type=\"number\"]",
-    "modifier": "value",
+    "signature": "input[id=\"quantity\"][type=\"number\"]",
     "value": "3"
   },
   {
     "type": "text",
-    "signature": "input[id=\"start-date\"][name=\"start-date\"][type=\"date\"]",
-    "modifier": "value",
+    "signature": "input[id=\"start-date\"][type=\"date\"]",
     "value": "2026-10-03"
   },
   {
     "type": "text",
-    "signature": "input[id=\"month\"][name=\"month\"][type=\"month\"]",
-    "modifier": "value",
+    "signature": "input[id=\"month\"][type=\"month\"]",
     "value": "2026-10"
   },
   {
     "type": "text",
-    "signature": "input[id=\"week\"][name=\"week\"][type=\"week\"]",
-    "modifier": "value",
+    "signature": "input[id=\"week\"][type=\"week\"]",
     "value": "2026-W40"
   },
   {
     "type": "text",
-    "signature": "input[id=\"time\"][name=\"time\"][type=\"time\"]",
-    "modifier": "value",
+    "signature": "input[id=\"time\"][type=\"time\"]",
     "value": "14:30"
   },
   {
     "type": "text",
-    "signature": "input[id=\"datetime\"][name=\"datetime\"][type=\"datetime-local\"]",
-    "modifier": "value",
+    "signature": "input[id=\"datetime\"][type=\"datetime-local\"]",
     "value": "2026-10-03T14:30"
   },
   {
     "type": "text",
-    "signature": "input[id=\"color\"][name=\"color\"][type=\"color\"]",
-    "modifier": "value",
+    "signature": "input[id=\"color\"][type=\"color\"]",
     "value": "#4b702e"
   },
   {
     "type": "text",
-    "signature": "input[id=\"range\"][name=\"range\"][type=\"range\"]",
-    "modifier": "value",
+    "signature": "input[id=\"range\"][type=\"range\"]",
     "value": "75"
   },
   {
     "type": "text",
-    "signature": "select[id=\"country\"][name=\"country\"]",
-    "modifier": "value",
-    "value": "TW"
+    "signature": "select[id=\"country\"]",
+    "value": "seoul"
   },
   {
     "type": "multiselect",
-    "signature": "select[id=\"interests\"][name=\"interests\"]",
+    "signature": "select[id=\"interests\"]",
     "modifier": "multiselect",
-    "value": "[\"HTML\",\"JavaScript\"]"
-  },
-  {
-    "type": "checkbox",
-    "signature": "input[id=\"newsletter\"][name=\"newsletter\"][type=\"checkbox\"]",
-    "modifier": "checked",
-    "value": "true"
-  },
-  {
-    "type": "radio",
-    "signature": "input[id=\"single-radio\"][type=\"radio\"]",
-    "modifier": "checked",
-    "value": "true"
+    "value": "[\"Paris\",\"Berlin\"]"
   },
   {
     "type": "radioGroup",
@@ -132,60 +89,6 @@
     "value": "123456"
   },
   {
-    "type": "text",
-    "signature": "input[id=\"readonly\"][name=\"readonly\"][type=\"text\"]",
-    "modifier": "value",
-    "value": "Programmatic update"
-  },
-  {
-    "type": "text",
-    "signature": "input[id=\"hidden-value\"][name=\"hidden-value\"][type=\"hidden\"]",
-    "modifier": "value",
-    "value": "Hidden example"
-  },
-  {
-    "type": "text",
-    "signature": "input[id=\"placeholder-target\"][name=\"placeholder-target\"][type=\"text\"][placeholder=\"Original placeholder\"]",
-    "modifier": "value",
-    "value": "Updated placeholder"
-  },
-  {
-    "type": "text",
-    "signature": "input[id=\"placeholder-target\"][name=\"placeholder-target\"][type=\"text\"][placeholder=\"Original placeholder\"]",
-    "modifier": "placeholder",
-    "value": "Updated placeholder"
-  },
-  {
-    "type": "text",
-    "signature": "div[id=\"editable\"][role=\"textbox\"]",
-    "modifier": "innerText",
-    "value": "Hello editor\nSecond line"
-  },
-  {
-    "type": "text",
-    "signature": "p[id=\"text-target\"]",
-    "modifier": "textContent",
-    "value": "Updated text content"
-  },
-  {
-    "type": "text",
-    "signature": "input[id=\"linked-visible\"][name=\"linked-visible\"][type=\"text\"]",
-    "modifier": "value",
-    "value": "Linked value"
-  },
-  {
-    "type": "text",
-    "signature": "practice-shadow[id=\"open-shadow\"] >>> input[name=\"shadow-input\"]",
-    "modifier": "value",
-    "value": "Open shadow value"
-  },
-  {
-    "type": "text",
-    "signature": "practice-shadow[id=\"closed-shadow\"] >>> input[name=\"shadow-input\"]",
-    "modifier": "value",
-    "value": "Closed shadow value"
-  },
-  {
     "type": "ariaSelect",
     "signature": "button[id=\"aria-city\"][role=\"combobox\"]",
     "modifier": "ariaSelect",
@@ -196,5 +99,183 @@
     "signature": "input[id=\"aria-search\"][role=\"combobox\"]",
     "modifier": "ariaSelect",
     "value": "Lima"
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"readonly\"]",
+    "value": "Programmatic update"
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"placeholder-target\"]",
+    "modifier": "placeholder",
+    "value": "Updated placeholder"
+  },
+  {
+    "type": "text",
+    "signature": "div[id=\"editable\"][role=\"textbox\"]",
+    "value": "Hello editor\nSecond line"
+  },
+  {
+    "type": "text",
+    "signature": "p[id=\"text-target\"]",
+    "modifier": "textContent",
+    "value": "Updated text content"
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"linked-visible\"]",
+    "value": "Linked value"
+  },
+  {
+    "type": "text",
+    "signature": "practice-shadow[id=\"open-shadow\"] >>> input[name=\"shadow-input\"]",
+    "value": "Open shadow value"
+  },
+  {
+    "type": "text",
+    "signature": "practice-shadow[id=\"closed-shadow\"] >>> input[name=\"shadow-input\"]",
+    "value": "Closed shadow value"
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"late-field\"]",
+    "value": "Late example"
+  },
+  {
+    "type": "click",
+    "signature": "button[id=\"insert-field\"][type=\"button\"]",
+    "modifier": "click",
+    "value": ""
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"frame-name\"]",
+    "value": "Frame example"
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"srcdoc-name\"]",
+    "value": "Srcdoc example"
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"disabled-input\"]",
+    "value": "Disabled example"
+  },
+  {
+    "type": "click",
+    "signature": "button[id=\"click-target\"][type=\"button\"]",
+    "modifier": "click",
+    "value": ""
+  },
+  {
+    "type": "click",
+    "signature": "a[id=\"click-link\"]",
+    "modifier": "click",
+    "value": ""
+  },
+  {
+    "type": "click",
+    "signature": "summary",
+    "modifier": "click",
+    "value": ""
+  },
+  {
+    "type": "click",
+    "signature": "button[id=\"role-tab\"][type=\"button\"][role=\"tab\"]",
+    "modifier": "click",
+    "value": ""
+  },
+  {
+    "type": "bootstrapSelect",
+    "signature": "select[id=\"bootstrap\"]",
+    "modifier": "bootstrapSelect",
+    "value": "Melbourne"
+  },
+  {
+    "type": "select2",
+    "signature": "select[id=\"select2\"]",
+    "modifier": "select2",
+    "value": "Rio"
+  },
+  {
+    "type": "tomSelect",
+    "signature": "select[id=\"tom-select\"]",
+    "modifier": "tomSelect",
+    "value": "Cancun"
+  },
+  {
+    "type": "chosen",
+    "signature": "select[id=\"chosen\"]",
+    "modifier": "chosen",
+    "value": "Dhaka"
+  },
+  {
+    "type": "tomSelect",
+    "signature": "input[id=\"tom-input\"]",
+    "modifier": "tomSelect",
+    "value": "New example"
+  },
+  {
+    "type": "tagify",
+    "signature": "input[id=\"tags\"]",
+    "modifier": "tagify",
+    "value": "[{\"value\":\"HTML\"},{\"value\":\"CSS\"}]"
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"flatpickr\"][type=\"text\"]",
+    "value": "2026-10-03"
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"jquery-date\"]",
+    "value": "2026-10-04"
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"jscolor-input\"]",
+    "value": "#4b702e"
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"coloris\"]",
+    "value": "#4b702e"
+  },
+  {
+    "type": "text",
+    "signature": "div[id=\"quill-input\"]",
+    "value": "Hello editor\nSecond line"
+  },
+  {
+    "type": "text",
+    "signature": "div[id=\"prosemirror-editor\"]",
+    "value": "Hello editor\nSecond line"
+  },
+  {
+    "type": "text",
+    "signature": "div[id=\"lexical-editor\"][role=\"textbox\"]",
+    "value": "Hello editor\nSecond line"
+  },
+  {
+    "type": "text",
+    "signature": "div[id=\"draft-input\"][role=\"textbox\"]",
+    "value": "Hello editor\nSecond line"
+  },
+  {
+    "type": "text",
+    "signature": "div[id=\"slate-editor\"][role=\"textbox\"]",
+    "value": "Hello editor\nSecond line"
+  },
+  {
+    "type": "text",
+    "signature": "div[id=\"tiny-editor\"][role=\"textbox\"]",
+    "value": "Hello editor\nSecond line"
+  },
+  {
+    "type": "text",
+    "signature": "input[id=\"react-input\"]",
+    "value": "React example"
   }
 ]
